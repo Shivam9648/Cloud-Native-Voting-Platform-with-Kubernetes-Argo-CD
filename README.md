@@ -19,6 +19,8 @@ This guide covers the steps to:
 ![Architecture diagram](k8s-kind-voting-app.png)
 
 ## Observability
+<img width="1919" height="907" alt="Screenshot 2025-08-18 010121" src="https://github.com/user-attachments/assets/4409aaac-3f37-43e0-834f-0c298723ad70" />
+
 
 <img width="1919" height="907" alt="Screenshot 2025-08-18 010150" src="https://github.com/user-attachments/assets/9d9541e7-ead0-4921-ac40-c302ae38e336" />
 
