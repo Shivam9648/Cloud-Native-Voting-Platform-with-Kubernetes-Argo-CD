@@ -20,8 +20,10 @@ This guide covers the steps to:
 
 ## Observability
 
-![Grafana diagram](grafana.png)
-![Prometheus diagram](prometheus.png)
+<img width="1916" height="971" alt="Screenshot 2025-08-18 010608" src="https://github.com/user-attachments/assets/952848ab-9404-403a-bdbf-bf0d77eb00a1" />
+
+<img width="1919" height="903" alt="Screenshot 2025-08-18 002103" src="https://github.com/user-attachments/assets/5117f4d4-3b29-4df7-a506-d04ce249e95a" />
+
 
 * A front-end web app in [Python](/vote) which lets you vote between two options
 * A [Redis](https://hub.docker.com/_/redis/) which collects new votes
